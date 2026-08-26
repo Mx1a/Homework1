@@ -1,0 +1,46 @@
+---
+title: "What is Data Science?"
+format: html
+editor: visual
+---
+
+## Answering Common Questions
+
+### What you think being a data scientist is about ?
+
+During my undergraduate years I did not know that data science existed at all. My thoughts on data science formed during the year that I worked in the Environmental Protection Agency. As part of my work I had to analyze large toxicology data sets. In my attempts I learned that there was a science to how to deal with data. There were default workflows and pipelines that were in place to analyze the data. The details of working with and forming workflows and pipelines formed my idea of what a data scientist does.
+
+Being a data scientist is about the ability to:
+
+- Take a data set from the real world
+- Analyze it to answer a question
+- Then prepare the data for analyses by “cleaning it”
+- Use the data to make visualizations that answer the base question.
+
+### Differences/similarities between data scientists and statisticians ?
+
+There is an overlap between being a data scientist and being a statistician. Every data scientist needs to know some statistics because it is at the base of everything that is done from cleaning data (which might include exclusion of data points) or different filtering techniques for outliers. The difference lies in the depth of knowledge and skills. The statistician may have a much more in-depth understanding about a filtering technique than a data analyst, although both may use it in their analysis. Similarly, a data scientist may understand the underlying structure of the data and the code that processes it more than the statistician, although both may use the same data for their analyses.
+
+### How you see yourself in relation to both ?
+
+I want to be a data scientist with exceptional knowledge in statistics. If there were an imaginary scale from zero to 100 of knowledge to become a statistician whereby being at a 100% makes me a statistician, I would want to be at 75% or close to that range of knowledge. I want to be able to utilize statistics correctly and know enough to be able to tell when a statistics problem needs to be addressed by a statistician.
+
+## Exploring Density using the Iris Data Set
+
+creating the variable y and exploring its structure:
+
+```{r}
+y <- density(iris$Petal.Width)
+class(y)
+typeof(y)
+str(y)
+```
+
+Having explored the structure of y we can plot the distribution of petal widths as follows
+
+```{r}
+#| echo: false
+plot(y)
+```
+
+The `echo: false` option disables the printing of code (only output is displayed).
